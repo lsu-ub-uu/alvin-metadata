@@ -91,10 +91,6 @@ binary	binary:10726437455728480	recordType	binary
 binary	binary:10726437455728480	system	alvinData
 binary	binary:10726437455728480	user	151515
 binary	binary:10726437455728480	validationType	genericBinary
-migrateBinary	migrateBinary:2477787219393815	recordType	migrateBinary
-migrateBinary	migrateBinary:2477787219393815	system	alvinData
-migrateBinary	migrateBinary:2477787219393815	user	151515
-migrateBinary	migrateBinary:2477787219393815	validationType	migrateBinary
 permissionUnit	3	alvin-location	3
 permissionUnit	3	recordType	permissionUnit
 permissionUnit	3	system	alvinData
